@@ -1,0 +1,71 @@
+groups:
+  - name: roadseg_stability
+    interval: 10s
+    rules:
+      - alert: RoadSegServiceDown
+        expr: up{job="roadseg"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "ML-сервис RoadSeg недоступен"
+          description: "Prometheus не может опросить /metrics сервиса api:8000 более 30 секунд."
+
+      - alert: RoadSegModelNotLoaded
+        expr: roadseg_model_loaded{job="roadseg",variant="fp32"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Основной вариант модели FP32 не загружен"
+          description: "Gauge roadseg_model_loaded{variant=\"fp32\"} равен 0: сервис работает в degraded-режиме."
+
+      - alert: RoadSegHighErrorRate
+        expr: >
+          sum(rate(roadseg_http_requests_total{job="roadseg",route="/predict",status=~"5.."}[5m]))
+          /
+          clamp_min(sum(rate(roadseg_http_requests_total{job="roadseg",route="/predict"}[5m])), 1e-9)
+          > 0.05
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Доля 5xx-ответов /predict выше 5%"
+          description: "За последние 5 минут доля серверных ошибок инференса превышает 5%."
+
+      - alert: RoadSegHighP95Latency
+        expr: >
+          histogram_quantile(
+            0.95,
+            sum by (le) (rate(roadseg_http_request_duration_seconds_bucket{job="roadseg",route="/predict"}[5m]))
+          ) > 2.0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p95 времени ответа /predict превышает 2 с"
+          description: "Нарушен целевой SLA по времени ответа (p95 <= 2 с на CPU)."
+
+      - alert: RoadSegInferenceP95High
+        expr: >
+          histogram_quantile(
+            0.95,
+            sum by (le, variant) (rate(roadseg_inference_duration_seconds_bucket{job="roadseg"}[5m]))
+          ) > 1.5
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p95 инференса ONNX Runtime превышает 1.5 с"
+          description: "Вариант {{ $labels.variant }} работает медленнее ожидаемого."
+
+      - alert: RoadSegValidationErrorsSpike
+        expr: >
+          sum(rate(roadseg_prediction_errors_total{job="roadseg",code=~"VALIDATION_ERROR|INVALID_IMAGE|UNSUPPORTED_FORMAT"}[5m]))
+          > 1
+        for: 3m
+        labels:
+          severity: info
+        annotations:
+          summary: "Всплеск ошибок валидации входных данных"
+          description: "Более 1 ошибки валидации в секунду за 5 минут: возможна некорректная интеграция клиента."

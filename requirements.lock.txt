@@ -1,0 +1,21 @@
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+colorama==0.4.6; platform_system == "Windows"
+fastapi==0.116.1
+flatbuffers==26.12.11
+h11==0.16.0
+idna==3.22
+numpy==2.4.6
+onnxruntime==1.32.0
+packaging==26.4
+pillow==11.3.0
+prometheus-client==0.26.0
+protobuf==7.37.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+python-multipart==0.0.20
+starlette==0.47.3
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+uvicorn==0.35.0

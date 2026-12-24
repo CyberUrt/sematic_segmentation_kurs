@@ -1,0 +1,198 @@
+{
+  "collection": "Moscow roads and city scenes — 10 test photos",
+  "purpose": "Локальные тестовые примеры для проверки сегментации на сценах, отличных от CamVid (domain shift: другая страна, разметка, автомобили, погода/освещение).",
+  "license_note": "Фотографии принадлежат их авторам и взяты из общедоступной выдачи поиска изображений; используются только как локальные тестовые входы, не для перераспространения. Перед публикацией проверьте лицензию каждого исходника.",
+  "count": 10,
+  "files": [
+    {
+      "file": "01_moscow_avenue_day.jpg",
+      "description": "Днём, загруженный проспект с автомобилями и зданиями",
+      "width": 2560,
+      "height": 1920,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 915095,
+      "sha256": "c5a492a238ee952f246c2ac04e0e80c3cfebd751d94671f3fe56d9fcfbc09d19",
+      "source_page": "/images/search?pos=0&img_url=https%3A%2F%2Fcdn4.telesco.pe%2Ffile%2FDWH6J5fJ7V92TappCwrbZCecdPJr7NVgewZBzFOTKuRIaSTEDiQjhzqJipFsLXw04JyTSDp1FxoW6848JME-MrwcHqCuKmoMimO1t3zHZVb8gmRG9hL9kkxDExQG8r696yVjPQLgejiHECP5vai-h4LlRh8B-Or4z_WsNhuhYcbREc9whH3N5TwEfB5a9ZnOJg-NhbkT0PWiZaT2cHvedofzHMCw9HoDBzKv3vs6PtihlmLFTk1yjQaLXWHL86Ryw_MyLljZKvype8P81sph8G_ydiCWgpnjMDHO-JF0jh0054NTMl1ToXC1gPUdArDuexn3STudme70rPHZpc-44Q.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "rentride.ru",
+      "source_title": "Аренда авто на месяц без водителя в Москве Прокат машин в RentRide",
+      "original_image_url": "https://acontrols.rentride.ru/storage/arenda/Moscow/AvtoMoscow-3.jpg",
+      "original_size": [
+        2560,
+        1920
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "02_moscow_crosswalk_day.webp",
+      "description": "Дневная улица с пешеходным переходом, автомобилями и пешеходом",
+      "width": 1332,
+      "height": 850,
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 133442,
+      "sha256": "c1f00246dbbd689a1cef568fcb7ab04ca6c56a0393199b12a8474e0fb1883181",
+      "source_page": "/images/search?pos=5&img_url=https%3A%2F%2Fimg.goodfon.com%2Fwallpaper%2Fnbig%2Fc%2F83%2Fgorod-ulitsa-moskva-doroga-mashiny-liudi-perekhod-sity-stree.webp&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "goodfon.ru",
+      "source_title": "Обои дорога, машина, город 3K на телефон и рабочий стол",
+      "original_image_url": "https://img.goodfon.ru/wallpaper/nbig/c/83/gorod-ulitsa-moskva-doroga-mashiny-liudi-perekhod-sity-stree.webp",
+      "original_size": [
+        1332,
+        850
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "03_moscow_highway_traffic.webp",
+      "description": "Дневная магистраль с плотным потоком автомобилей",
+      "width": 1000,
+      "height": 667,
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 238358,
+      "sha256": "eca43c4de4a941bf2150d7fc16cbb39da41dfbbe819cb8bc7247668851ab0c21",
+      "source_page": "/images/search?pos=7&img_url=https%3A%2F%2Fst.overclockers.ru%2Fimages%2Fsoft%2F2025%2F08%2F30%2Ftrans_big.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "rg.ru",
+      "source_title": "Трафик - последние новости сегодня - Российская газета",
+      "original_image_url": "https://cdnstatic.rg.ru/uploads/images/143/80/34/RIAN_03052199.HR.ru.jpg",
+      "original_size": [
+        1000,
+        667
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "04_moscow_dashcam_street.jpg",
+      "description": "Вид из салона автомобиля на московскую улицу",
+      "width": 900,
+      "height": 675,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 281844,
+      "sha256": "fe8e8fd8b936912cd56e7fa228310ec8398ebb8effefc56d8d61566c06dac570",
+      "source_page": "/images/search?pos=8&img_url=https%3A%2F%2Fs4.files.enjourney.ru%2Fupload%2F78edba17daca9989672ea2dfb21e0464%2Fe70b458b8777954450a0d2c5f1396e39.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "oleg-24.livejournal.com",
+      "source_title": "Дороги Москвы через лобовое стекло : oleg_24 - ЖЖ",
+      "original_image_url": "https://ic.pics.livejournal.com/kwakin_misha/65622566/3407889/3407889_900.jpg",
+      "original_size": [
+        900,
+        675
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "05_moscow_sunset_glare.jpg",
+      "description": "Закат, контражур и блики солнца, вид из автомобиля",
+      "width": 960,
+      "height": 720,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 141529,
+      "sha256": "9a90f900e7b4ba0ca8f4e7b548b9a18579b31e015d2f685c56e6ebdf085a694c",
+      "source_page": "/images/search?pos=12&img_url=https%3A%2F%2Fa1.drive-data.ru%2F28479eas-960.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "drive2.ru",
+      "source_title": "Москва утренняя. - Subaru Forester (SJ) бензин, 2 л, 2014 года другое DRIVE2",
+      "original_image_url": "https://a1.drive-data.ru/28479eas-960.jpg",
+      "original_size": [
+        960,
+        720
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "06_moscow_dashcam_wide.jpg",
+      "description": "Широкий вид из автомобиля: улица, машины, здания",
+      "width": 1280,
+      "height": 720,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 155672,
+      "sha256": "9d3a21bdc4bf8d4f06f89e9caf6d4ac773e1c329f1ad5d285dacaf8a21bd8478",
+      "source_page": "/images/search?pos=15&img_url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FweHTNpVoNB4%2Fmaxresdefault.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "youtube.com",
+      "source_title": "Вид на Москву из окошка автомобиля. - YouTube",
+      "original_image_url": "https://i.ytimg.com/vi/weHTNpVoNB4/maxresdefault.jpg",
+      "original_size": [
+        1280,
+        720
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "07_moscow_night_traffic.jpg",
+      "description": "Ночная пробка в центре Москвы (проверка domain shift)",
+      "width": 1200,
+      "height": 630,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 226736,
+      "sha256": "acd6a7cef053c1fe15467521ddb7d38c3526ca2638db278c520e79ea3eb6e979",
+      "source_page": "/images/search?pos=17&img_url=https%3A%2F%2Fcarsweek.ru%2Fupload%2F2023%2F%25D0%25A1%25D0%25B5%25D0%25BD%25D1%2582%25D1%258F%25D0%25B1%25D1%2580%25D1%258C%2F13%2Frei5.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "varlamov.me",
+      "source_title": "Как вы это терпите? - Teletype",
+      "original_image_url": "https://img2.teletype.in/files/d0/89/d089dda5-db7b-4b0a-a483-5aeecdbfa2cd.jpeg",
+      "original_size": [
+        1200,
+        630
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "08_moscow_city_from_car.jpg",
+      "description": "Вид на Москва-Сити из автомобиля",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 655582,
+      "sha256": "3feedf8878015093e87b7eb0ef09dfab2d0d53d447681db0de6cc71b10f0c0b2",
+      "source_page": "/images/search?pos=26&img_url=https%3A%2F%2Fa1.drive-data.ru%2Feaee9bes-1920.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "drive2.ru",
+      "source_title": "Люблю Москву после НГ - DRIVE2",
+      "original_image_url": "https://a1.drive-data.ru/eaee9bes-1920.jpg",
+      "original_size": [
+        1920,
+        1080
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "09_moscow_highway_clear.jpg",
+      "description": "Свободная магистраль с жилыми домами и деревьями",
+      "width": 1440,
+      "height": 727,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 291780,
+      "sha256": "582f027a181d7b644891badc5e286b4d51491f3263f1c2b8b564b4f2c862efb0",
+      "source_page": "/images/search?pos=27&img_url=https%3A%2F%2Fcont.ws%2Fuploads%2Fpic%2F2021%2F12%2F1621922233_22-phonoteka_org-p-fon-dorogi-v-gorode-31.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "cont.ws",
+      "source_title": "Испанца покорила широта русской души и улиц - истории из жизни - КОНТ",
+      "original_image_url": "https://cont.ws/uploads/pic/2021/12/1621922233_22-phonoteka_org-p-fon-dorogi-v-gorode-31.jpg",
+      "original_size": [
+        1440,
+        727
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    },
+    {
+      "file": "10_moscow_highway_day.jpg",
+      "description": "Дневная магистраль с автомобилями, городом и облаками",
+      "width": 1024,
+      "height": 768,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 305295,
+      "sha256": "c87fc1431294bab440fbd6b47f3857cec6451060fc1aaf2fb38d48bd18283db1",
+      "source_page": "/images/search?pos=29&img_url=https%3A%2F%2Fspeedcam.online%2Fwp-content%2Fuploads%2F2019%2F04%2Fdvizhenie.jpg&search_client=unknown&text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0+%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B+%D0%B4%D0%BD%D1%91%D0%BC&rpt=simage&lr=43",
+      "source_domain": "presnya.mos.ru",
+      "source_title": "Транспортные объекты Москвы подготовили к осени",
+      "original_image_url": "https://presnya.mos.ru/upload/medialibrary/93d/image1-_1_.jpg",
+      "original_size": [
+        1024,
+        768
+      ],
+      "retrieved_via": "Yandex Images results page opened with Playwright (Google Images returned bot-challenge page from this network)"
+    }
+  ]
+}
